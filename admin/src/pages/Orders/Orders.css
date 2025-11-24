@@ -1,0 +1,8 @@
+/* Orders.css */
+.orders-page {
+  flex: 1;              /* take remaining space next to sidebar */
+  padding: 20px;
+  color: black;         /* make sure text is visible */
+  font-size: 18px;
+  z-index: 1;
+}
